@@ -1,5 +1,7 @@
 # Craigslist-Ok-to-Contact
 
+(Craigslist has removed the feature this scraper targets)
+
 Introducing the Craigslist Ok to Contact Scraper. This python scraper makes it easy to find contacts on Craigslist to reach out to and offer your services.
 
 Simply include the category of the section on craigslist into the input.csv file and run the scraper with the following command. 
@@ -27,3 +29,5 @@ I hope you find this useful. It is very powerful if used in conjunction with a C
 *** The Scraper has been updated to work with proxy and new result pages. ***
 
 *** Please see Craigslist_Scraper_1.3.0.py ***
+
+
